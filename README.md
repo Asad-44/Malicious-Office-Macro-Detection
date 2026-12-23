@@ -100,7 +100,7 @@ Malicious-Office-Macro-Detection/
 ├── verify_results.py
 ├── test_pipeline.py
 ├── requirements.txt
-├── Member_B_ML_Experiments.ipynb
+├── Macro_Detection_Experiments.ipynb.ipynb
 ├── README.md
 │
 ├── results/
