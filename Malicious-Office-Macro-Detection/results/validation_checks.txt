@@ -1,0 +1,8 @@
+PASS: 87 unique execution records; correct CV/external counts and all 12 configurations.
+PASS: confusion counts, F1, FAR, accuracy and DS2 rates verified from recorded counts.
+PASS: all five-fold means/SDs, all comparison differences and 72 paper-comparison entries verified.
+Group fold 1: n=2659; benign=294; malicious=2365
+Group fold 2: n=3363; benign=538; malicious=2825
+Group fold 3: n=3348; benign=333; malicious=3015
+Group fold 4: n=4124; benign=1473; malicious=2651
+Group fold 5: n=3179; benign=301; malicious=2878

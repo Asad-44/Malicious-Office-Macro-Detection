@@ -1,0 +1,11 @@
+test_all_paper_configurations (test_pipeline.TestPipeline.test_all_paper_configurations) ... ok
+test_feature_partitions (test_pipeline.TestPipeline.test_feature_partitions) ... ok
+test_fold_coverage (test_pipeline.TestPipeline.test_fold_coverage) ... ok
+test_metrics (test_pipeline.TestPipeline.test_metrics) ... ok
+test_model_parameters (test_pipeline.TestPipeline.test_model_parameters) ... ok
+test_train_only_scaler (test_pipeline.TestPipeline.test_train_only_scaler) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.024s
+
+OK

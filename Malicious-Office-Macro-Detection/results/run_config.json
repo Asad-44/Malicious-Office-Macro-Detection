@@ -1,0 +1,87 @@
+{
+  "paper_doi": "10.3390/app132212101",
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "numpy": "2.4.1",
+  "scipy": "1.16.1",
+  "sklearn": "1.7.1",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "dataset_manifest": {
+    "ds1_prepared.csv": {
+      "shape": [
+        16673,
+        124
+      ],
+      "sha256": "ea2c289919cfd6b9c005255fc190897456cc7d19d12fab49cc6aa1759b5793c9"
+    },
+    "combined_features.csv": {
+      "shape": [
+        16673,
+        123
+      ],
+      "sha256": "41e5b83f4b95dd56ef6d3afef9b2dd8ee9e67e25f3773a778bb2c151671c5204"
+    },
+    "obfuscation_features.csv": {
+      "shape": [
+        16673,
+        77
+      ],
+      "sha256": "af1fb0c3603c8808546a8ddcd7d1981cd738436ca070861cb665b11470795564"
+    },
+    "suspicious_features.csv": {
+      "shape": [
+        16673,
+        46
+      ],
+      "sha256": "33e45a4f4b95493551a8e4d9d9019ceb8ab90fb882dc430add2b865ab6c99d06"
+    },
+    "ds2_combined.csv": {
+      "shape": [
+        2885,
+        123
+      ],
+      "sha256": "487fb8041ea558e14faf4763d767a9f9a0db1bb299939a45f2c612fa6c0e4b28"
+    },
+    "ds2_obfuscation.csv": {
+      "shape": [
+        2885,
+        77
+      ],
+      "sha256": "e568989868834f3df3efb7a00c9cac1e0e4e8c39f8e619f2b44651c978c5c5db"
+    },
+    "ds2_suspicious.csv": {
+      "shape": [
+        2885,
+        46
+      ],
+      "sha256": "bbd69d4a76ac2d70a855bf17868459553578945f4357a2d4b992dbd8c466ed3e"
+    }
+  },
+  "primary_seed": 42,
+  "folds": 5,
+  "splitter": "StratifiedKFold(shuffle=True, random_state=42)",
+  "model_params": {
+    "RF": "RandomForestClassifier(n_jobs=1, random_state=42)",
+    "SVM": "Pipeline(steps=[('scale', StandardScaler()), ('model', SVC(cache_size=128))])",
+    "KNN": "Pipeline(steps=[('scale', StandardScaler()),\n                ('model', KNeighborsClassifier(n_jobs=1, n_neighbors=3))])",
+    "MLP": "MLPClassifier(hidden_layer_sizes=(150,), max_iter=500, random_state=42)"
+  },
+  "feature_slices": {
+    "Obfuscation": [
+      0,
+      77
+    ],
+    "Keywords": [
+      77,
+      123
+    ],
+    "Combined": [
+      0,
+      123
+    ]
+  },
+  "dataset2_labels": "All 1 per paper; no label in CSV",
+  "scaling": "StandardScaler fitted in each SVM/KNN training fold only; MLP raw features per paper description",
+  "original_notebook_status": "Repository listing verified; source cells unavailable; implementation independently reconstructed from published settings.",
+  "assumptions": "Unspecified parameters scikit-learn 1.7.1 defaults; stratified shuffled 5-fold and seed 42 chosen for reproducibility. No relabeling/deduplication.",
+  "extra_validation": true
+}
